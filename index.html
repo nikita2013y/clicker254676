@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Моя игра</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body>
+
+  <script>
+    c=0;m=1;k=0;document.body.onclick = function(){c=c+m;document.body.innerHTML = c;if (c===100) {
+    m=2;document.body.bgColor = 'rbga(0,80,220,1)'
+            document.body.style.color = 'rgba(22,0,70,2)'
+} else {
+    k=k+1
+};if (m>2) {
+        document.body.innerHTML = '<h1>нажми F5<h1>';document.body.onclick = function(){c=0};document.body.bgColor = 'rbga(255,80,220,1)'
+            document.body.style.color = 'rgba(22,255,70,2)'
+                } else {
+                    k=k+1
+                }if (m<0) {
+                    document.body.innerHTML = '<h1>нажми F5<h1>';document.body.onclick = function(){c=0};document.body.bgColor = 'rbga(233,80,22,1)'
+            document.body.style.color = 'rgba(22,25,70,2)'
+                } else {
+                    k=k+1
+                }}
+    document.body.innerHTML = c
+        document.body.bgColor = 'rbga(0,100,255,1)'
+            document.body.style.color = 'rgba(255,0,0,2)'
+                if (m>2) {
+                    document.body.innerHTML = '<h1>не считеришь<h1>';document.body.onclick = function(){c=0}
+                } else {
+                    k=k+1
+                }if (k===0) {
+                    k=99
+                } else {
+                    k=50
+                };
+  </script>
+
+</body>
+</html>
